@@ -255,7 +255,7 @@ Security event investigation, log analysis, monitoring, and threat detection.
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
  
-<a href="https://github.com/zyadmohamed88">
+<a href="https://github.com/zyad-elsheshtawy">
 <img src="https://img.shields.io/badge/GitHub-Follow-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
 </a>
  
