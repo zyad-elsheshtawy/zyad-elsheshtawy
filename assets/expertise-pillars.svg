@@ -1,0 +1,67 @@
+<svg width="1200" height="202" viewBox="0 0 1200 202" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1426"/>
+      <stop offset="100%" stop-color="#070D1B"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- PILLAR 1: Blue Team & SOC -->
+  <rect x="1" y="1" width="284" height="200" rx="14" fill="url(#pBg)" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.3"/>
+  <rect x="20" y="20" width="40" height="40" rx="10" fill="#082438" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="1.2"/>
+  <path d="M 40 28 L 50 32 V 40 C 50 46 45.8 50.8 40 53 C 34.2 50.8 30 46 30 40 V 32 Z" stroke="#00E5FF" stroke-width="1.8" fill="none"/>
+  <path d="M 36.5 40 L 39 42.5 L 44.5 36.5" stroke="#00E5FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="37" class="mono" font-size="10.5" fill="#00E5FF">01 // DEFENSE</text>
+  <text x="72" y="55" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">SOC &amp; Blue Team</text>
+  <line x1="20" y1="74" x2="265" y2="74" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="20" y="100" class="sans" font-size="13" fill="#CBD5E1">•  24/7 SIEM Monitoring &amp; Triage</text>
+  <text x="20" y="124" class="sans" font-size="13" fill="#CBD5E1">•  Splunk, Wazuh, QRadar &amp; ELK</text>
+  <text x="20" y="148" class="sans" font-size="13" fill="#CBD5E1">•  Log Correlation &amp; Alert Tuning</text>
+  <text x="20" y="172" class="sans" font-size="13" fill="#CBD5E1">•  SOC Playbooks &amp; Escalation</text>
+
+  <!-- PILLAR 2: Digital Forensics -->
+  <rect x="305" y="1" width="284" height="200" rx="14" fill="url(#pBg)" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.3"/>
+  <rect x="324" y="20" width="40" height="40" rx="10" fill="#1E1038" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="342" cy="38" r="8.5" stroke="#C084FC" stroke-width="1.8" fill="none"/>
+  <line x1="348.5" y1="44.5" x2="354" y2="50" stroke="#C084FC" stroke-width="2" stroke-linecap="round"/>
+  <text x="376" y="37" class="mono" font-size="10.5" fill="#C084FC">02 // EVIDENCE</text>
+  <text x="376" y="55" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">Digital Forensics</text>
+  <line x1="324" y1="74" x2="569" y2="74" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="324" y="100" class="sans" font-size="13" fill="#CBD5E1">•  Windows Memory DFIR (Vol 3)</text>
+  <text x="324" y="124" class="sans" font-size="13" fill="#CBD5E1">•  Registry &amp; Transaction Logs</text>
+  <text x="324" y="148" class="sans" font-size="13" fill="#CBD5E1">•  KAPE &amp; Zimmerman Artifacts</text>
+  <text x="324" y="172" class="sans" font-size="13" fill="#CBD5E1">•  Timeline Reconstruction</text>
+
+  <!-- PILLAR 3: Incident Response -->
+  <rect x="609" y="1" width="284" height="200" rx="14" fill="url(#pBg)" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.3"/>
+  <rect x="628" y="20" width="40" height="40" rx="10" fill="#062825" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.2"/>
+  <path d="M 650 28 L 640 41 H 648 L 646 52 L 657 38 H 649 Z" stroke="#34D399" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+  <text x="680" y="37" class="mono" font-size="10.5" fill="#34D399">03 // RESPONSE</text>
+  <text x="680" y="55" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">Incident Response</text>
+  <line x1="628" y1="74" x2="873" y2="74" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="628" y="100" class="sans" font-size="13" fill="#CBD5E1">•  Detection Engineering (Sigma)</text>
+  <text x="628" y="124" class="sans" font-size="13" fill="#CBD5E1">•  Proactive Threat Hunting</text>
+  <text x="628" y="148" class="sans" font-size="13" fill="#CBD5E1">•  MITRE ATT&amp;CK TTP Mapping</text>
+  <text x="628" y="172" class="sans" font-size="13" fill="#CBD5E1">•  Containment &amp; IOC Pivoting</text>
+
+  <!-- PILLAR 4: Network & Firewall Security -->
+  <rect x="913" y="1" width="286" height="200" rx="14" fill="url(#pBg)" stroke="#EE3124" stroke-opacity="0.5" stroke-width="1.3"/>
+  <rect x="932" y="20" width="40" height="40" rx="10" fill="#2F0E12" stroke="#EE3124" stroke-opacity="0.75" stroke-width="1.2"/>
+  <rect x="941" y="30" width="22" height="20" rx="3" stroke="#F87171" stroke-width="1.7" fill="none"/>
+  <line x1="941" y1="37" x2="963" y2="37" stroke="#F87171" stroke-width="1.4"/>
+  <line x1="941" y1="43" x2="963" y2="43" stroke="#F87171" stroke-width="1.4"/>
+  <line x1="952" y1="30" x2="952" y2="37" stroke="#F87171" stroke-width="1.4"/>
+  <line x1="948" y1="37" x2="948" y2="43" stroke="#F87171" stroke-width="1.4"/>
+  <line x1="956" y1="43" x2="956" y2="50" stroke="#F87171" stroke-width="1.4"/>
+  <text x="984" y="37" class="mono" font-size="10.5" fill="#F87171">04 // PERIMETER</text>
+  <text x="984" y="55" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">Network &amp; FortiGate</text>
+  <line x1="932" y1="74" x2="1179" y2="74" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="932" y="100" class="sans" font-size="13" fill="#CBD5E1">•  Fortinet FortiOS 7.4 Admin</text>
+  <text x="932" y="124" class="sans" font-size="13" fill="#CBD5E1">•  NGFW Policies, VPN &amp; IPS</text>
+  <text x="932" y="148" class="sans" font-size="13" fill="#CBD5E1">•  PCAP Analysis (Wireshark)</text>
+  <text x="932" y="172" class="sans" font-size="13" fill="#CBD5E1">•  NSM with Zeek, Suricata &amp; Snort</text>
+</svg>
