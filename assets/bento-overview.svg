@@ -1,0 +1,124 @@
+<svg width="1200" height="404" viewBox="0 0 1200 404" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       TILE 01: SPECIALIZED TRACKS & DIPLOMAS (TOP-LEFT)
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <rect x="1" y="1" width="732" height="252" rx="14" fill="#11161F" stroke="#212836" stroke-width="1.2"/>
+  <text x="28" y="32" class="mono" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">01 · SPECIALIZED DIPLOMAS &amp; TRACKS</text>
+
+  <!-- Row 1: WE SOC Diploma -->
+  <rect x="28" y="50" width="94" height="26" rx="6" fill="#1D152E" stroke="#4C2A85" stroke-width="1"/>
+  <text x="75" y="67" class="mono" font-size="11" font-weight="700" fill="#D8B4FE" text-anchor="middle">WE</text>
+  <text x="138" y="67.5" class="sans" font-size="14.5" font-weight="600" fill="#F8FAFC">SOC Diploma</text>
+  <text x="242" y="67.5" class="sans" font-size="12.5" fill="#64748B">— Telecom Egypt</text>
+  <text x="704" y="67" class="mono" font-size="11" fill="#94A3B8" text-anchor="end">SIEM · Triage · Playbooks</text>
+  <line x1="28" y1="90" x2="704" y2="90" stroke="#1C2330" stroke-width="1"/>
+
+  <!-- Row 2: NTI Network Security -->
+  <rect x="28" y="102" width="94" height="26" rx="6" fill="#0F2234" stroke="#1E4B72" stroke-width="1"/>
+  <text x="75" y="119" class="mono" font-size="11" font-weight="700" fill="#7DD3FC" text-anchor="middle">NTI</text>
+  <text x="138" y="119.5" class="sans" font-size="14.5" font-weight="600" fill="#F8FAFC">Network Security Track</text>
+  <text x="312" y="119.5" class="sans" font-size="12.5" fill="#64748B">— Nat. Telecom Institute</text>
+  <text x="704" y="119" class="mono" font-size="11" fill="#94A3B8" text-anchor="end">Perimeter · IDS/IPS · PCAP</text>
+  <line x1="28" y1="142" x2="704" y2="142" stroke="#1C2330" stroke-width="1"/>
+
+  <!-- Row 3: NTI × Fortinet FortiGate -->
+  <rect x="28" y="154" width="94" height="26" rx="6" fill="#2A1317" stroke="#6E242C" stroke-width="1"/>
+  <text x="75" y="171" class="mono" font-size="10.5" font-weight="700" fill="#FCA5A5" text-anchor="middle">FORTINET</text>
+  <text x="138" y="171.5" class="sans" font-size="14.5" font-weight="600" fill="#F8FAFC">FortiGate (FortiOS 7.4 Admin)</text>
+  <text x="358" y="171.5" class="sans" font-size="12.5" fill="#64748B">— NTI × Fortinet</text>
+  <text x="704" y="171" class="mono" font-size="11" fill="#94A3B8" text-anchor="end">NGFW · VPN · Policies</text>
+  <line x1="28" y1="194" x2="704" y2="194" stroke="#1C2330" stroke-width="1"/>
+
+  <!-- Row 4: DEPI IR Analyst -->
+  <rect x="28" y="206" width="94" height="26" rx="6" fill="#0D2421" stroke="#1B564A" stroke-width="1"/>
+  <text x="75" y="223" class="mono" font-size="11" font-weight="700" fill="#6EE7B7" text-anchor="middle">DEPI</text>
+  <text x="138" y="223.5" class="sans" font-size="14.5" font-weight="600" fill="#F8FAFC">Incident Response Analyst</text>
+  <text x="330" y="223.5" class="sans" font-size="12.5" fill="#64748B">— MCIT Initiative</text>
+  <text x="704" y="223" class="mono" font-size="11" fill="#94A3B8" text-anchor="end">IR Lifecycle · Hunting</text>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       TILE 02: CORE STACK & CAPABILITIES (TOP-RIGHT)
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <rect x="749" y="1" width="450" height="252" rx="14" fill="#11161F" stroke="#212836" stroke-width="1.2"/>
+  <text x="777" y="32" class="mono" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">02 · TECHNICAL ARSENAL</text>
+
+  <!-- Domain 1 -->
+  <rect x="777" y="50" width="3" height="32" rx="1.5" fill="#38BDF8"/>
+  <text x="792" y="63" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">SOC &amp; SIEM Operations</text>
+  <text x="792" y="80" class="mono" font-size="11.5" fill="#8B949E">Splunk · Wazuh · IBM QRadar · ELK Stack</text>
+
+  <!-- Domain 2 -->
+  <rect x="777" y="100" width="3" height="32" rx="1.5" fill="#A78BFA"/>
+  <text x="792" y="113" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Digital Forensics (DFIR)</text>
+  <text x="792" y="130" class="mono" font-size="11.5" fill="#8B949E">Volatility 3 · KAPE · Registry · Zimmerman</text>
+
+  <!-- Domain 3 -->
+  <rect x="777" y="150" width="3" height="32" rx="1.5" fill="#F87171"/>
+  <text x="792" y="163" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Network &amp; Firewall Defense</text>
+  <text x="792" y="180" class="mono" font-size="11.5" fill="#8B949E">FortiGate · Wireshark · Zeek · Suricata</text>
+
+  <!-- Domain 4 -->
+  <rect x="777" y="200" width="3" height="32" rx="1.5" fill="#34D399"/>
+  <text x="792" y="213" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Detection &amp; Automation</text>
+  <text x="792" y="230" class="mono" font-size="11.5" fill="#8B949E">MITRE ATT&amp;CK · Sigma · Python · K8s · Linux</text>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       TILE 03: SANS RESEARCH & CURRICULUM (BOTTOM-LEFT)
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <rect x="1" y="269" width="468" height="134" rx="14" fill="#11161F" stroke="#212836" stroke-width="1.2"/>
+  <text x="28" y="300" class="mono" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">03 · SANS RESEARCH &amp; STUDY</text>
+
+  <!-- 5 Clean Monospace Pills -->
+  <rect x="28" y="316" width="76" height="30" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="66" y="335.5" class="mono" font-size="12" font-weight="700" fill="#38BDF8" text-anchor="middle">SEC450</text>
+
+  <rect x="112" y="316" width="76" height="30" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="150" y="335.5" class="mono" font-size="12" font-weight="700" fill="#38BDF8" text-anchor="middle">SEC504</text>
+
+  <rect x="196" y="316" width="76" height="30" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="234" y="335.5" class="mono" font-size="12" font-weight="700" fill="#38BDF8" text-anchor="middle">SEC511</text>
+
+  <rect x="280" y="316" width="76" height="30" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="318" y="335.5" class="mono" font-size="12" font-weight="700" fill="#A78BFA" text-anchor="middle">FOR500</text>
+
+  <rect x="364" y="316" width="76" height="30" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="402" y="335.5" class="mono" font-size="12" font-weight="700" fill="#A78BFA" text-anchor="middle">FOR508</text>
+
+  <text x="28" y="376" class="sans" font-size="12.5" fill="#8B949E">Blue Team Ops, Incident Handling &amp; Advanced Windows DFIR notes.</text>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       TILE 04: CERTIFICATIONS & FOUNDATIONS (BOTTOM-RIGHT)
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <rect x="485" y="269" width="714" height="134" rx="14" fill="#11161F" stroke="#212836" stroke-width="1.2"/>
+  <text x="513" y="300" class="mono" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">04 · CERTIFICATIONS &amp; CORE FOUNDATIONS</text>
+
+  <!-- Row 1 Pills -->
+  <rect x="513" y="314" width="144" height="28" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="585" y="332" class="sans" font-size="12" font-weight="600" fill="#E2E8F0" text-anchor="middle">EC-Council ECIR</text>
+
+  <rect x="667" y="314" width="152" height="28" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="743" y="332" class="sans" font-size="12" font-weight="600" fill="#E2E8F0" text-anchor="middle">EC-Council ECDFP</text>
+
+  <rect x="829" y="314" width="176" height="28" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="917" y="332" class="sans" font-size="12" font-weight="600" fill="#E2E8F0" text-anchor="middle">Ethical Hacker (CEH)</text>
+
+  <rect x="1015" y="314" width="156" height="28" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="1093" y="332" class="sans" font-size="12" font-weight="600" fill="#E2E8F0" text-anchor="middle">CompTIA Security+</text>
+
+  <!-- Row 2 Pills (Zero overlap with Tile 01) -->
+  <rect x="513" y="352" width="166" height="28" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="596" y="370" class="sans" font-size="12" font-weight="600" fill="#CBD5E1" text-anchor="middle">Cisco CCNA</text>
+
+  <rect x="689" y="352" width="234" height="28" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="806" y="370" class="sans" font-size="12" font-weight="600" fill="#CBD5E1" text-anchor="middle">Linux Administration / RHCSA</text>
+
+  <rect x="933" y="352" width="238" height="28" rx="7" fill="#0B0F17" stroke="#263245" stroke-width="1"/>
+  <text x="1052" y="370" class="sans" font-size="12" font-weight="600" fill="#CBD5E1" text-anchor="middle">Microsoft MCSA</text>
+</svg>
