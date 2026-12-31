@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=820&lines=SOC+Analyst+%7C+WE+SOC+Diploma+%7C+DEPI+IR+Analyst;NTI+%C3%97+Fortinet+FortiGate+(FortiOS+7.4)+Network+Security;Windows+%26+Memory+Forensics+(Volatility+3+%C2%B7+KAPE+%C2%B7+DFIR);Detection+Engineering+%7C+Splunk+%C2%B7+Wazuh+%C2%B7+QRadar+%C2%B7+Sigma;Investigating+Threats.+Hunting+Evidence.+Hardening+Defense." alt="Animated Typing Highlights" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=840&lines=SOC+Analyst+%7C+WE+SOC+Diploma+%7C+DEPI+IR+Analyst;NTI+Network+Security+%26+Fortinet+FortiGate+(FortiOS+7.4);Windows+%26+Memory+Forensics+(Volatility+3+%C2%B7+KAPE+%C2%B7+DFIR);Detection+Engineering+%7C+Splunk+%C2%B7+Wazuh+%C2%B7+QRadar+%C2%B7+Sigma;Investigating+Threats.+Hunting+Evidence.+Hardening+Defense." alt="Animated Typing Highlights" />
 
 <br/>
 
@@ -142,9 +142,9 @@
 | Program / Certification | Organization / Track | Domain |
 | :--- | :--- | :--- |
 | **WE SOC Diploma** | **WE (Telecom Egypt)** | `SOC Operations & SIEM` |
-| **Fortinet FortiGate (FortiOS 7.4 Administrator)** | **NTI × Fortinet** | `NGFW & Network Security` |
+| **NTI Network Security Track** | **National Telecom Institute (NTI)** | `Network Security & Defense` |
+| **Fortinet FortiGate (FortiOS 7.4 Administrator)** | **NTI × Fortinet** | `NGFW & Firewall Administration` |
 | **DEPI Incident Response Analyst Track** | **DEPI (MCIT)** | `Incident Response & DFIR` |
-| **NTI Network Security Training** | **National Telecom Institute (NTI)** | `Network Defense` |
 | **EC-Council ECIR** | **EC-Council** | `Incident Response` |
 | **EC-Council ECDFP** | **EC-Council** | `Digital Forensics` |
 | **Certified Ethical Hacker (CEH)** | **EC-Council** | `Ethical Hacking` |

@@ -117,15 +117,15 @@
     <circle cx="74" cy="203" r="4" fill="#C084FC"/>
     <text x="86" y="207.5" class="sub" font-size="12.5" fill="#F3E8FF">WE — SOC Diploma</text>
 
-    <!-- NTI Fortinet FortiGate -->
-    <rect x="256" y="186" width="234" height="34" rx="8" fill="#191322" stroke="#EE3124" stroke-opacity="0.75" stroke-width="1.2"/>
+    <!-- NTI Network Security & Fortinet FortiGate -->
+    <rect x="256" y="186" width="268" height="34" rx="8" fill="#191322" stroke="#EE3124" stroke-opacity="0.75" stroke-width="1.2"/>
     <circle cx="274" cy="203" r="4" fill="#EE3124"/>
-    <text x="286" y="207.5" class="sub" font-size="12.5" fill="#FEE2E2">NTI × Fortinet FortiGate</text>
+    <text x="286" y="207.5" class="sub" font-size="12.5" fill="#FEE2E2">NTI · Network Sec &amp; FortiGate</text>
 
     <!-- DEPI IR Analyst -->
-    <rect x="502" y="186" width="206" height="34" rx="8" fill="#0D1D33" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.2"/>
-    <circle cx="520" cy="203" r="4" fill="#00E5FF"/>
-    <text x="532" y="207.5" class="sub" font-size="12.5" fill="#E0F2FE">DEPI — IR Analyst</text>
+    <rect x="536" y="186" width="194" height="34" rx="8" fill="#0D1D33" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="554" cy="203" r="4" fill="#00E5FF"/>
+    <text x="566" y="207.5" class="sub" font-size="12.5" fill="#E0F2FE">DEPI — IR Analyst</text>
 
     <!-- Terminal Readout Bar -->
     <rect x="56" y="242" width="654" height="38" rx="8" fill="#070E1E" stroke="#1E3A5F" stroke-width="1"/>
