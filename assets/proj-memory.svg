@@ -1,4 +1,4 @@
-<svg width="586" height="192" viewBox="0 0 586 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+﻿<svg width="586" height="192" viewBox="0 0 586 192" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="c"><rect x="1" y="1" width="584" height="190" rx="14"/></clipPath>
     <style>
@@ -9,36 +9,36 @@
     </style>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="586" height="192" fill="#121620"/>
+    <rect width="586" height="192" fill="#1C2438"/>
     <!-- Subtle Accent Top Bar (Left-anchored for editorial elegance) -->
-    <rect x="24" y="0" width="120" height="3" rx="1.5" fill="#A78BFA"/>
+    <rect x="24" y="0" width="120" height="3" rx="1.5" fill="#C4B5FD"/>
 
-    <rect x="24" y="24" width="36" height="36" rx="9" fill="#1E1A33" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="24" y="24" width="36" height="36" rx="9" fill="#312954" stroke="#C4B5FD" stroke-opacity="0.45" stroke-width="1"/>
     <circle cx="40.5" cy="40.5" r="6.5" stroke="#C4B5FD" stroke-width="1.8" fill="none"/>
     <line x1="45" y1="45" x2="50" y2="50" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"/>
 
-    <text x="72" y="37" class="mono" font-size="10.5" font-weight="600" fill="#A78BFA" letter-spacing="1.2">MEMORY FORENSICS · CASE-B-2084</text>
-    <text x="72" y="56" class="sans" font-size="18.5" font-weight="700" fill="#F1F5F9">Windows-Memory-Forensics</text>
+    <text x="72" y="37" class="mono" font-size="10.5" font-weight="600" fill="#C4B5FD" letter-spacing="1.2">MEMORY FORENSICS · CASE-B-2084</text>
+    <text x="72" y="56" class="sans" font-size="18.5" font-weight="700" fill="#FFFFFF">Windows-Memory-Forensics</text>
 
-    <rect x="468" y="26" width="94" height="24" rx="12" fill="#181D2B" stroke="#293145" stroke-width="1"/>
-    <circle class="dot" cx="481" cy="38" r="3" fill="#A78BFA"/>
-    <text x="491" y="42" class="mono" font-size="10" font-weight="600" fill="#CBD5E1">OPEN REPO ↗</text>
+    <rect x="468" y="26" width="94" height="24" rx="12" fill="#27334E" stroke="#42557C" stroke-width="1"/>
+    <circle class="dot" cx="481" cy="38" r="3" fill="#C4B5FD"/>
+    <text x="491" y="42" class="mono" font-size="10" font-weight="600" fill="#FFFFFF">OPEN REPO ↗</text>
 
-    <text x="24" y="94" class="sans" font-size="13.5" fill="#94A3B8">Windows 10 Volatility 3 investigation with 11-layer Export-Csv deep-dive,</text>
-    <text x="24" y="114" class="sans" font-size="13.5" fill="#94A3B8">recovered artifacts, Python verification scripts &amp; 72-slide presentation.</text>
+    <text x="24" y="94" class="sans" font-size="13.5" fill="#FFFFFF">Windows 10 Volatility 3 investigation with 11-layer Export-Csv deep-dive,</text>
+    <text x="24" y="114" class="sans" font-size="13.5" fill="#FFFFFF">recovered artifacts, Python verification scripts &amp; 72-slide presentation.</text>
 
     <!-- Calm Uniform Slate Tags with Subtle Accent Dots -->
-    <rect x="24" y="142" width="106" height="26" rx="7" fill="#181D2B" stroke="#262F42" stroke-width="1"/>
-    <circle cx="38" cy="155" r="2.8" fill="#A78BFA"/>
-    <text x="48" y="159" class="mono" font-size="11" fill="#CBD5E1">Volatility 3</text>
+    <rect x="24" y="142" width="106" height="26" rx="7" fill="#27334E" stroke="#3D4F73" stroke-width="1"/>
+    <circle cx="38" cy="155" r="2.8" fill="#C4B5FD"/>
+    <text x="48" y="159" class="mono" font-size="11" fill="#FFFFFF">Volatility 3</text>
 
-    <rect x="138" y="142" width="114" height="26" rx="7" fill="#181D2B" stroke="#262F42" stroke-width="1"/>
-    <circle cx="152" cy="155" r="2.8" fill="#A78BFA"/>
-    <text x="162" y="159" class="mono" font-size="11" fill="#CBD5E1">Windows DFIR</text>
+    <rect x="138" y="142" width="114" height="26" rx="7" fill="#27334E" stroke="#3D4F73" stroke-width="1"/>
+    <circle cx="152" cy="155" r="2.8" fill="#C4B5FD"/>
+    <text x="162" y="159" class="mono" font-size="11" fill="#FFFFFF">Windows DFIR</text>
 
-    <rect x="260" y="142" width="78" height="26" rx="7" fill="#181D2B" stroke="#262F42" stroke-width="1"/>
-    <circle cx="274" cy="155" r="2.8" fill="#A78BFA"/>
-    <text x="284" y="159" class="mono" font-size="11" fill="#CBD5E1">Python</text>
+    <rect x="260" y="142" width="78" height="26" rx="7" fill="#27334E" stroke="#3D4F73" stroke-width="1"/>
+    <circle cx="274" cy="155" r="2.8" fill="#C4B5FD"/>
+    <text x="284" y="159" class="mono" font-size="11" fill="#FFFFFF">Python</text>
   </g>
-  <rect x="1" y="1" width="584" height="190" rx="14" stroke="#232938" stroke-width="1.2" fill="none"/>
+  <rect x="1" y="1" width="584" height="190" rx="14" stroke="#344260" stroke-width="1.2" fill="none"/>
 </svg>
