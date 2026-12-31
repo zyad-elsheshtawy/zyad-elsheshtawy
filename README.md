@@ -1,94 +1,104 @@
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="Zyad Elsheshtawy — SOC Analyst · Incident Response · DFIR" />
+<img width="100%" src="./assets/hero-dynamic.svg" alt="Zyad Elsheshtawy — SOC Analyst · Incident Response · Digital Forensics" />
 
 <br/>
 
-<!-- UNIFIED MONOCHROME LINK RAIL -->
-<a href="https://www.linkedin.com/in/zyadelsheshtawy10/"><img src="https://img.shields.io/badge/LINKEDIN-zyadelsheshtawy10-161E2E?style=flat-square&labelColor=11161F" alt="LinkedIn" /></a>&nbsp;
-<a href="https://tryhackme.com/p/ZIZOooooOnly1"><img src="https://img.shields.io/badge/TRYHACKME-ZIZOooooOnly1-161E2E?style=flat-square&labelColor=11161F" alt="TryHackMe" /></a>&nbsp;
-<a href="https://medium.com/@zyadelking73"><img src="https://img.shields.io/badge/MEDIUM-@zyadelking73-161E2E?style=flat-square&labelColor=11161F" alt="Medium" /></a>&nbsp;
-<a href="mailto:zyadelking73@gmail.com"><img src="https://img.shields.io/badge/EMAIL-zyadelking73@gmail.com-161E2E?style=flat-square&labelColor=11161F" alt="Email" /></a>&nbsp;
-<img src="https://komarev.com/ghpvc/?username=zyad-elsheshtawy&label=VIEWS&color=161E2E&style=flat-square" alt="Profile Views" />
+<!-- VIBRANT SOCIAL ACTION BAR -->
+<a href="https://www.linkedin.com/in/zyadelsheshtawy10/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&labelColor=0B1226" alt="LinkedIn" /></a>
+<a href="https://tryhackme.com/p/ZIZOooooOnly1"><img src="https://img.shields.io/badge/TRYHACKME-PROFILE-E11D48?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0B1226" alt="TryHackMe" /></a>
+<a href="https://medium.com/@zyadelking73"><img src="https://img.shields.io/badge/MEDIUM-ARTICLES-00E599?style=for-the-badge&logo=medium&logoColor=white&labelColor=0B1226" alt="Medium" /></a>
+<a href="mailto:zyadelking73@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-A855F7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1226" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=zyad-elsheshtawy&label=VIEWS&color=00F0FF&style=for-the-badge" alt="Profile Views" />
 
 <br/><br/>
 
-<img width="100%" src="./assets/bento-overview.svg" alt="Credentials, Technical Stack, SANS Research & Certifications" />
+<img width="100%" src="./assets/bento-vibrant.svg" alt="WE SOC Diploma, NTI Network Security, Fortinet FortiGate, DEPI IR, Stack & Certifications" />
 
 </div>
 
 <br/>
 
-### Selected Work & Security Labs
+## 🚀 Featured Labs & Security Projects
 
-<table>
+<table align="center" width="100%">
 <tr>
 <td width="50%" valign="top">
 
-**[Windows Memory Forensics (`CASE-B-2084`)](https://github.com/zyad-elsheshtawy/Windows-Memory-Forensics)**  
-Windows 10 Volatility 3 investigation featuring an 11-layer `Export-Csv` deep-dive, recovered artifacts, Python verification scripts, and a 72-slide presentation.  
-<sub>`Volatility 3` · `Windows DFIR` · `Python`</sub>
+### 🧠 [Windows Memory Forensics (`CASE-B-2084`)](https://github.com/zyad-elsheshtawy/Windows-Memory-Forensics)
+Windows 10 Volatility 3 investigation featuring an 11-layer `Export-Csv` execution deep-dive, recovered forensic artifacts, Python verification scripts, and a 72-slide interactive presentation.
+
+![Volatility 3](https://img.shields.io/badge/Volatility_3-0B1226?style=flat-square&logo=python&logoColor=00F0FF) ![Windows DFIR](https://img.shields.io/badge/Windows_DFIR-2E1065?style=flat-square) ![Artifact Recovery](https://img.shields.io/badge/Artifact_Recovery-082F49?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-**[SOC Path 2 Masterclass Handbook](https://github.com/zyad-elsheshtawy/SOC-PATH-2-Masterclass)**  
-Enterprise SOC & Detection Engineering reference with 907 lab screenshots, `SPL` / `KQL` / `EQL` playbooks, Sigma rules, and IR lifecycles.  
-<sub>`SOC` · `SIEM Queries` · `Sigma`</sub>
+### 🛡️ [SOC Path 2 Masterclass Handbook](https://github.com/zyad-elsheshtawy/SOC-PATH-2-Masterclass)
+Enterprise SOC & Detection Engineering reference with **907 lab evidence screenshots**, `SPL` / `KQL` / `EQL` playbooks, Sigma rules, CTI frameworks, and full IR lifecycles.
+
+![SOC Ops](https://img.shields.io/badge/SOC_Ops-082F49?style=flat-square) ![SPL KQL EQL](https://img.shields.io/badge/SPL_%2F_KQL_%2F_EQL-064E3B?style=flat-square) ![Sigma](https://img.shields.io/badge/Sigma_Rules-2E1065?style=flat-square)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[FortiOS 7.4 Administrator Library](https://github.com/zyad-elsheshtawy/Forti-OS-7.4-Administartor)**  
-14-module Fortinet FortiGate study library covering NGFW policies, NAT, routing, IPsec/SSL VPN, and IPS from NTI × Fortinet training.  
-<sub>`Fortinet` · `FortiGate` · `NTI`</sub>
+### 🔥 [FortiOS 7.4 Administrator Library](https://github.com/zyad-elsheshtawy/Forti-OS-7.4-Administartor)
+Complete 14-module **Fortinet FortiGate** training library covering NGFW policies, NAT, routing, IPsec/SSL VPN, and IPS from NTI × Fortinet training.
+
+![Fortinet](https://img.shields.io/badge/Fortinet-591220?style=flat-square&logo=fortinet&logoColor=white) ![FortiOS 7.4](https://img.shields.io/badge/FortiOS_7.4-7C2D12?style=flat-square) ![NTI](https://img.shields.io/badge/NTI-0B3B66?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-**[THM DetectMare — APT21 Sigma Hunting](https://github.com/zyad-elsheshtawy/THM-DetectMare-Writeup)**  
-Detection-as-Code threat hunting writeup and tuned Sigma rules reconstructing the APT21 attack lifecycle.  
-<sub>`Detection-as-Code` · `Sigma` · `APT21`</sub>
+### 🎯 [THM DetectMare — APT21 Sigma Hunting](https://github.com/zyad-elsheshtawy/THM-DetectMare-Writeup)
+Detection-as-Code (`DaC`) threat hunting writeup & tuned **Sigma rules** reconstructing the full APT21 attack lifecycle on TryHackMe.
+
+![DaC](https://img.shields.io/badge/Detection--as--Code-064E3B?style=flat-square) ![APT21](https://img.shields.io/badge/APT21-591220?style=flat-square) ![Threat Hunting](https://img.shields.io/badge/Threat_Hunting-2E1065?style=flat-square)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[MiniShop Kubernetes Security Lab](https://github.com/zyad-elsheshtawy/minishop-security-lab)**  
-Hands-on cluster hardening comparing baseline vs hardened configurations across RBAC, NetworkPolicies, and Pod security contexts.  
-<sub>`Kubernetes` · `RBAC` · `CloudSec`</sub>
+### ☸️ [MiniShop Kubernetes Security Lab](https://github.com/zyad-elsheshtawy/minishop-security-lab)
+Hands-on Kubernetes hardening lab contrasting baseline vs hardened cluster deployments across least-privilege **RBAC**, **NetworkPolicies**, and Pod security contexts.
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0B3B66?style=flat-square&logo=kubernetes&logoColor=white) ![RBAC](https://img.shields.io/badge/RBAC-2E1065?style=flat-square) ![CloudSec](https://img.shields.io/badge/CloudSec-064E3B?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-**[AndroGoat Analysis](https://github.com/zyad-elsheshtawy/AndroGoat-Static-Analysis-Lab) & [FYNZA Steganalysis](https://github.com/zyad-elsheshtawy/FYNZA)**  
-Mobile static analysis with MobSF/JADX/Apktool, plus an AI steganalysis platform deploying a custom PyTorch `ResNet-18` model.  
-<sub>`MobSF` · `PyTorch` · `Security Research`</sub>
+### 📱 [AndroGoat Lab](https://github.com/zyad-elsheshtawy/AndroGoat-Static-Analysis-Lab) & 🔐 [FYNZA AI Steganalysis](https://github.com/zyad-elsheshtawy/FYNZA)
+Static/dynamic OWASP AndroGoat analysis (`MobSF`, `JADX`, `Apktool`), plus **FYNZA** — military-grade steganography & custom PyTorch `ResNet-18` AI steganalysis.
+
+![MobSF](https://img.shields.io/badge/MobSF-082F49?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch_ResNet--18-7C2D12?style=flat-square) ![Crypto](https://img.shields.io/badge/Steganalysis-2E1065?style=flat-square)
 
 </td>
 </tr>
 </table>
 
 <p align="center">
-<sub><strong>SANS Study Hubs:</strong>&nbsp;
-<a href="https://github.com/zyad-elsheshtawy/SANS-SEC450-Notes">SEC450 · Blue Team Ops</a> &nbsp;·&nbsp;
-<a href="https://github.com/zyad-elsheshtawy/SEC-504">SEC504 · Incident Handling</a> &nbsp;·&nbsp;
-<a href="https://github.com/zyad-elsheshtawy/SANS-SEC-511">SEC511 · Continuous Monitoring</a>
-</sub>
+<a href="https://github.com/zyad-elsheshtawy/SANS-SEC450-Notes"><img src="https://img.shields.io/badge/SANS_HUB-SEC450_Blue_Team-00F0FF?style=flat-square&labelColor=0B1226" alt="SANS SEC450" /></a>
+<a href="https://github.com/zyad-elsheshtawy/SEC-504"><img src="https://img.shields.io/badge/SANS_HUB-SEC504_Incident_Handling-FF3B5C?style=flat-square&labelColor=0B1226" alt="SANS SEC504" /></a>
+<a href="https://github.com/zyad-elsheshtawy/SANS-SEC-511"><img src="https://img.shields.io/badge/SANS_HUB-SEC511_Continuous_Monitoring-00E599?style=flat-square&labelColor=0B1226" alt="SANS SEC511" /></a>
 </p>
 
 <br/>
 
+## ⚡ Live GitHub Telemetry
+
 <div align="center">
 
-<img height="158" src="https://github-readme-stats-fast.vercel.app/api?username=zyad-elsheshtawy&show_icons=true&include_all_commits=true&bg_color=11161F&title_color=F8FAFC&icon_color=38BDF8&text_color=94A3B8&border_color=212836&border_radius=12" alt="GitHub Stats" />&nbsp;
-<img height="158" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=zyad-elsheshtawy&layout=compact&langs_count=6&bg_color=11161F&title_color=F8FAFC&text_color=94A3B8&border_color=212836&border_radius=12" alt="Top Languages" />
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=zyad-elsheshtawy&show_icons=true&include_all_commits=true&bg_color=090F22&title_color=00F0FF&icon_color=A855F7&text_color=E2E8F0&border_color=3B2D6E&border_radius=14" alt="GitHub Stats" />&nbsp;
+<img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=zyad-elsheshtawy&layout=compact&langs_count=6&bg_color=090F22&title_color=00F0FF&text_color=E2E8F0&border_color=3B2D6E&border_radius=14" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="100%" src="./assets/footer.svg" alt="Prevention is ideal, but detection is a must." />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=zyad-elsheshtawy&bg_color=090F22&color=CBD5E1&line=00F0FF&point=FF3B5C&area=true&area_color=A855F7&border_color=3B2D6E&hide_border=false&radius=14" alt="Contribution Activity Graph" />
+
+<br/><br/>
+
+<img width="100%" src="./assets/footer-dynamic.svg" alt="Prevention is ideal, but detection is a must." />
 
 </div>
