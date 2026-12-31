@@ -1,16 +1,15 @@
-<svg width="1200" height="18" viewBox="0 0 1200 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="16" viewBox="0 0 1200 16" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="divLine" x1="0" y1="9" x2="1200" y2="9" gradientUnits="userSpaceOnUse">
+    <linearGradient id="divLine" x1="0" y1="8" x2="1200" y2="8" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#F59E0B" stop-opacity="0.8"/>
-      <stop offset="44%" stop-color="#F43F5E" stop-opacity="0.9"/>
-      <stop offset="68%" stop-color="#A855F7" stop-opacity="0.9"/>
-      <stop offset="88%" stop-color="#10B981" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FB7185" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#34D399" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="glider" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#E2E8F0" stop-opacity="0.7"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <style>
@@ -20,12 +19,9 @@
         80% { opacity: 1; }
         100% { transform: translateX(1260px); opacity: 0; }
       }
-      @keyframes dotPulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
-      .beam { animation: flow 5.5s ease-in-out infinite; }
-      .dot { animation: dotPulse 3s ease-in-out infinite; }
+      .beam { animation: flow 6.5s ease-in-out infinite; }
     </style>
   </defs>
-  <rect x="0" y="8" width="1200" height="2" rx="1" fill="url(#divLine)"/>
-  <rect class="beam" x="0" y="7.5" width="150" height="3" rx="1.5" fill="url(#glider)"/>
-  <circle class="dot" cx="600" cy="9" r="3.5" fill="#C084FC"/>
+  <rect x="0" y="7.5" width="1200" height="1.2" rx="0.6" fill="url(#divLine)"/>
+  <rect class="beam" x="0" y="7" width="140" height="2" rx="1" fill="url(#glider)"/>
 </svg>

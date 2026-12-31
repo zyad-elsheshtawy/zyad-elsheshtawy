@@ -1,48 +1,43 @@
-<svg width="586" height="196" viewBox="0 0 586 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="586" height="192" viewBox="0 0 586 192" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="topBar" x1="0" y1="0" x2="586" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F43F5E"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
-    </linearGradient>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="586" y2="196" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1E1119"/>
-      <stop offset="100%" stop-color="#27131E"/>
-    </linearGradient>
-    <clipPath id="c"><rect x="1.5" y="1.5" width="583" height="193" rx="16"/></clipPath>
+    <clipPath id="c"><rect x="1" y="1" width="584" height="190" rx="14"/></clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace; }
       @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
-      .dot { animation: pulse 2.8s ease-in-out 1s infinite; }
+      .dot { animation: pulse 3.2s ease-in-out 1.2s infinite; }
     </style>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="586" height="196" fill="url(#cardBg)"/>
-    <rect width="586" height="4.5" fill="url(#topBar)"/>
+    <rect width="586" height="192" fill="#121620"/>
+    <rect x="24" y="0" width="120" height="3" rx="1.5" fill="#FB7185"/>
 
-    <rect x="24" y="24" width="38" height="38" rx="10" fill="#4C1124" stroke="#F43F5E" stroke-opacity="0.7" stroke-width="1.2"/>
-    <rect x="34" y="34" width="18" height="18" rx="3" stroke="#FDA4AF" stroke-width="1.8" fill="none"/>
-    <line x1="34" y1="40" x2="52" y2="40" stroke="#FDA4AF" stroke-width="1.4"/>
-    <line x1="34" y1="46" x2="52" y2="46" stroke="#FDA4AF" stroke-width="1.4"/>
+    <rect x="24" y="24" width="36" height="36" rx="9" fill="#2A1721" stroke="#FB7185" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="33.5" y="33.5" width="17" height="17" rx="3" stroke="#FDA4AF" stroke-width="1.7" fill="none"/>
+    <line x1="33.5" y1="39.5" x2="50.5" y2="39.5" stroke="#FDA4AF" stroke-width="1.3"/>
+    <line x1="33.5" y1="45" x2="50.5" y2="45" stroke="#FDA4AF" stroke-width="1.3"/>
 
-    <text x="74" y="38" class="mono" font-size="10.5" font-weight="700" fill="#FB7185" letter-spacing="1.2">NETWORK SECURITY · 14 MODULES</text>
-    <text x="74" y="58" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">Forti-OS-7.4-Administartor</text>
+    <text x="72" y="37" class="mono" font-size="10.5" font-weight="600" fill="#FB7185" letter-spacing="1.2">NETWORK SECURITY · 14 MODULES</text>
+    <text x="72" y="56" class="sans" font-size="18.5" font-weight="700" fill="#F1F5F9">Forti-OS-7.4-Administartor</text>
 
-    <rect x="462" y="26" width="100" height="26" rx="13" fill="#3D1221" stroke="#F43F5E" stroke-opacity="0.6" stroke-width="1"/>
-    <circle class="dot" cx="477" cy="39" r="3.5" fill="#FB7185"/>
-    <text x="488" y="43" class="mono" font-size="10.5" font-weight="700" fill="#FFE4E6">OPEN REPO ↗</text>
+    <rect x="468" y="26" width="94" height="24" rx="12" fill="#181D2B" stroke="#293145" stroke-width="1"/>
+    <circle class="dot" cx="481" cy="38" r="3" fill="#FB7185"/>
+    <text x="491" y="42" class="mono" font-size="10" font-weight="600" fill="#CBD5E1">OPEN REPO ↗</text>
 
-    <text x="24" y="96" class="sans" font-size="13.5" fill="#CBD5E1">Complete 14-module Fortinet FortiGate training library covering firewall</text>
-    <text x="24" y="117" class="sans" font-size="13.5" fill="#CBD5E1">policies, NAT, routing, IPsec/SSL VPN, web filtering &amp; IPS defense.</text>
+    <text x="24" y="94" class="sans" font-size="13.5" fill="#94A3B8">Complete 14-module Fortinet FortiGate training library covering firewall</text>
+    <text x="24" y="114" class="sans" font-size="13.5" fill="#94A3B8">policies, NAT, routing, IPsec/SSL VPN, web filtering &amp; IPS defense.</text>
 
-    <rect x="24" y="144" width="88" height="28" rx="8" fill="#3B1526" stroke="#F43F5E" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="68" y="162" class="mono" font-size="11.5" font-weight="700" fill="#FECDD3" text-anchor="middle">Fortinet</text>
+    <rect x="24" y="142" width="90" height="26" rx="7" fill="#181D2B" stroke="#262F42" stroke-width="1"/>
+    <circle cx="38" cy="155" r="2.8" fill="#FB7185"/>
+    <text x="48" y="159" class="mono" font-size="11" fill="#CBD5E1">Fortinet</text>
 
-    <rect x="122" y="144" width="102" height="28" rx="8" fill="#33230F" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="173" y="162" class="mono" font-size="11.5" font-weight="700" fill="#FDE68A" text-anchor="middle">FortiOS 7.4</text>
+    <rect x="122" y="142" width="106" height="26" rx="7" fill="#181D2B" stroke="#262F42" stroke-width="1"/>
+    <circle cx="136" cy="155" r="2.8" fill="#FB7185"/>
+    <text x="146" y="159" class="mono" font-size="11" fill="#CBD5E1">FortiOS 7.4</text>
 
-    <rect x="234" y="144" width="76" height="28" rx="8" fill="#2E1A52" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="272" y="162" class="mono" font-size="11.5" font-weight="700" fill="#E9D5FF" text-anchor="middle">NGFW</text>
+    <rect x="236" y="142" width="76" height="26" rx="7" fill="#181D2B" stroke="#262F42" stroke-width="1"/>
+    <circle cx="250" cy="155" r="2.8" fill="#FB7185"/>
+    <text x="260" y="159" class="mono" font-size="11" fill="#CBD5E1">NGFW</text>
   </g>
-  <rect x="1.5" y="1.5" width="583" height="193" rx="16" stroke="#E11D48" stroke-opacity="0.7" stroke-width="1.4" fill="none"/>
+  <rect x="1" y="1" width="584" height="190" rx="14" stroke="#232938" stroke-width="1.2" fill="none"/>
 </svg>
