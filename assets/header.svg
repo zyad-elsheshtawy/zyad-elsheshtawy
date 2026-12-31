@@ -1,48 +1,48 @@
 <svg width="1200" height="232" viewBox="0 0 1200 232" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Bright Harmonious Multi-Color Pastel Aurora (Peach -> Rose -> Lavender -> Mint) -->
-    <linearGradient id="pastelSky" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FDBA74"/>
-      <stop offset="33%" stop-color="#FDA4AF"/>
-      <stop offset="68%" stop-color="#C4B5FD"/>
-      <stop offset="100%" stop-color="#86EFAC"/>
+    <!-- Rich Dark-Mode Velvet Base -->
+    <linearGradient id="darkBase" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141126"/>
+      <stop offset="38%" stop-color="#1D132B"/>
+      <stop offset="72%" stop-color="#141B29"/>
+      <stop offset="100%" stop-color="#0E1F1E"/>
     </linearGradient>
 
-    <linearGradient id="waveMist1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
-      <stop offset="50%" stop-color="#FFF7ED" stop-opacity="0.46"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+    <!-- Lively Multi-Color Jewel Wave Gradients -->
+    <linearGradient id="waveJewel1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.30"/>
+      <stop offset="33%" stop-color="#F43F5E" stop-opacity="0.34"/>
+      <stop offset="68%" stop-color="#A855F7" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.32"/>
     </linearGradient>
 
-    <linearGradient id="waveMist2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.30"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#ECFDF5" stop-opacity="0.32"/>
+    <linearGradient id="waveJewel2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#F43F5E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.24"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="340" y1="60" x2="860" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="35%" stop-color="#FDA4AF"/>
+      <stop offset="70%" stop-color="#D8B4FE"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
     </linearGradient>
 
     <linearGradient id="ruleGrad" x1="420" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#27173A" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#27173A" stop-opacity="0.65"/>
-      <stop offset="70%" stop-color="#27173A" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#27173A" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#F43F5E" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#A855F7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </linearGradient>
 
     <style>
       .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; }
       .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace; }
 
-      @keyframes waveDriftA {
-        0%, 100% { transform: translateX(0px); }
-        50% { transform: translateX(-42px); }
-      }
-      @keyframes waveDriftB {
-        0%, 100% { transform: translateX(-30px); }
-        50% { transform: translateX(22px); }
-      }
-      @keyframes sparkle {
-        0%, 100% { opacity: 0.12; }
-        50% { opacity: 0.96; }
-      }
+      @keyframes waveDriftA { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-42px); } }
+      @keyframes waveDriftB { 0%, 100% { transform: translateX(-30px); } 50% { transform: translateX(22px); } }
+      @keyframes sparkle { 0%, 100% { opacity: 0.1; } 50% { opacity: 0.95; } }
       @keyframes sub1 {
         0%, 27% { opacity: 1; transform: translateY(0px); }
         33%, 94% { opacity: 0; transform: translateY(-6px); }
@@ -58,10 +58,7 @@
         68%, 93% { opacity: 1; transform: translateY(0px); }
         100% { opacity: 0; transform: translateY(-6px); }
       }
-      @keyframes breathe {
-        0%, 100% { opacity: 0.45; }
-        50% { opacity: 1; }
-      }
+      @keyframes breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
 
       .w1 { animation: waveDriftA 8s ease-in-out infinite; }
       .w2 { animation: waveDriftB 10.5s ease-in-out infinite; }
@@ -78,41 +75,41 @@
     </style>
   </defs>
 
-  <!-- Main Organic Multi-Color Pastel Wave -->
-  <path d="M 0 0 L 1200 0 L 1200 180 C 980 228, 750 158, 550 194 C 330 230, 160 168, 0 192 Z" fill="url(#pastelSky)"/>
+  <!-- Main Organic Dark-Mode Wave -->
+  <path d="M 0 0 L 1200 0 L 1200 180 C 980 228, 750 158, 550 194 C 330 230, 160 168, 0 192 Z" fill="url(#darkBase)"/>
 
-  <!-- Animated Translucent Mist Waves -->
-  <path class="w1" d="M -50 154 C 190 204, 430 134, 690 174 C 930 212, 1110 146, 1280 172 L 1280 0 L -50 0 Z" fill="url(#waveMist1)"/>
-  <path class="w2" d="M -50 170 C 230 136, 490 210, 750 170 C 990 132, 1130 196, 1280 164 L 1280 196 C 1030 224, 780 166, 550 196 C 330 226, 160 170, -50 196 Z" fill="url(#waveMist2)"/>
+  <!-- Animated Vibrant Multi-Color Translucent Waves -->
+  <path class="w1" d="M -50 154 C 190 204, 430 134, 690 174 C 930 212, 1110 146, 1280 172 L 1280 0 L -50 0 Z" fill="url(#waveJewel1)"/>
+  <path class="w2" d="M -50 170 C 230 136, 490 210, 750 170 C 990 132, 1130 196, 1280 164 L 1280 196 C 1030 224, 780 166, 550 196 C 330 226, 160 170, -50 196 Z" fill="url(#waveJewel2)"/>
 
-  <!-- Appearing and Disappearing Bright Sparkles -->
-  <circle class="sp1" cx="132" cy="48" r="3" fill="#FFFFFF"/>
-  <circle class="sp2" cx="246" cy="118" r="2.3" fill="#FFFFFF"/>
-  <circle class="sp3" cx="338" cy="38" r="2.1" fill="#FFF7ED"/>
-  <circle class="sp4" cx="876" cy="44" r="3" fill="#FFFFFF"/>
-  <circle class="sp5" cx="980" cy="116" r="2.4" fill="#FFFFFF"/>
-  <circle class="sp6" cx="1074" cy="56" r="2.2" fill="#ECFDF5"/>
+  <!-- Appearing and Disappearing Jewel Sparkles -->
+  <circle class="sp1" cx="132" cy="48" r="2.6" fill="#FBBF24"/>
+  <circle class="sp2" cx="246" cy="118" r="2.2" fill="#FB7185"/>
+  <circle class="sp3" cx="338" cy="38" r="2.0" fill="#FDE68A"/>
+  <circle class="sp4" cx="876" cy="44" r="2.6" fill="#C084FC"/>
+  <circle class="sp5" cx="980" cy="116" r="2.4" fill="#34D399"/>
+  <circle class="sp6" cx="1074" cy="56" r="2.2" fill="#6EE7B7"/>
 
-  <!-- Crisp Deep Charcoal-Plum Typography -->
-  <text x="600" y="94" class="title" font-size="46" fill="#231434" text-anchor="middle" letter-spacing="2.4">
+  <!-- Luminous Vibrant Gradient Title -->
+  <text x="600" y="94" class="title" font-size="46" fill="url(#titleGrad)" text-anchor="middle" letter-spacing="2.4">
     ZYAD ELSHESHTAWY
   </text>
 
-  <rect class="rule" x="430" y="110" width="340" height="2.2" rx="1.1" fill="url(#ruleGrad)"/>
+  <rect class="rule" x="420" y="110" width="360" height="2.4" rx="1.2" fill="url(#ruleGrad)"/>
 
   <!-- Smoothly Crossfading Subtitle -->
   <g class="t1">
-    <text x="600" y="142" class="mono" font-size="15" font-weight="600" fill="#2D1B44" text-anchor="middle" letter-spacing="1.2">
+    <text x="600" y="142" class="mono" font-size="15" font-weight="600" fill="#F1F5F9" text-anchor="middle" letter-spacing="1.2">
       SOC Analyst  ·  Incident Response  ·  Digital Forensics
     </text>
   </g>
   <g class="t2" opacity="0">
-    <text x="600" y="142" class="mono" font-size="15" font-weight="600" fill="#2D1B44" text-anchor="middle" letter-spacing="1.2">
+    <text x="600" y="142" class="mono" font-size="15" font-weight="600" fill="#D8B4FE" text-anchor="middle" letter-spacing="1.2">
       Threat Detection  ·  Windows &amp; Memory Forensics  ·  Blue Team
     </text>
   </g>
   <g class="t3" opacity="0">
-    <text x="600" y="142" class="mono" font-size="15" font-weight="600" fill="#2D1B44" text-anchor="middle" letter-spacing="1.2">
+    <text x="600" y="142" class="mono" font-size="15" font-weight="600" fill="#6EE7B7" text-anchor="middle" letter-spacing="1.2">
       Investigating Threats. Hunting Evidence. Defending Networks.
     </text>
   </g>

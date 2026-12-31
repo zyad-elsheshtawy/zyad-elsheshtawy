@@ -1,48 +1,47 @@
 <svg width="586" height="196" viewBox="0 0 586 196" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="topBar" x1="0" y1="0" x2="586" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FDA4AF"/>
-      <stop offset="100%" stop-color="#C4B5FD"/>
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#A855F7"/>
     </linearGradient>
     <linearGradient id="cardBg" x1="0" y1="0" x2="586" y2="196" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFDFB"/>
-      <stop offset="100%" stop-color="#FDF2F8"/>
+      <stop offset="0%" stop-color="#1E1224"/>
+      <stop offset="100%" stop-color="#25142C"/>
     </linearGradient>
     <clipPath id="c"><rect x="1.5" y="1.5" width="583" height="193" rx="16"/></clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace; }
-      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      .dot { animation: pulse 3s ease-in-out 2.5s infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .dot { animation: pulse 2.8s ease-in-out 2.5s infinite; }
     </style>
   </defs>
   <g clip-path="url(#c)">
     <rect width="586" height="196" fill="url(#cardBg)"/>
-    <rect width="586" height="6" fill="url(#topBar)"/>
+    <rect width="586" height="4.5" fill="url(#topBar)"/>
 
-    <!-- Icon Chip -->
-    <rect x="24" y="24" width="38" height="38" rx="10" fill="#FCE7F3" stroke="#F9A8D4" stroke-width="1.2"/>
-    <rect x="36" y="39" width="14" height="11" rx="2.5" stroke="#BE185D" stroke-width="1.8" fill="none"/>
-    <path d="M 39 39 V 36 A 4 4 0 0 1 47 36 V 39" stroke="#BE185D" stroke-width="1.8" fill="none"/>
+    <rect x="24" y="24" width="38" height="38" rx="10" fill="#4A1238" stroke="#EC4899" stroke-opacity="0.7" stroke-width="1.2"/>
+    <rect x="36" y="39" width="14" height="11" rx="2.5" stroke="#F9A8D4" stroke-width="1.8" fill="none"/>
+    <path d="M 39 39 V 36 A 4 4 0 0 1 47 36 V 39" stroke="#F9A8D4" stroke-width="1.8" fill="none"/>
 
-    <text x="74" y="38" class="mono" font-size="10.5" font-weight="700" fill="#DB2777" letter-spacing="1.2">AI STEGANALYSIS &amp; MOBILE SEC</text>
-    <text x="74" y="58" class="sans" font-size="19" font-weight="800" fill="#1F1633">FYNZA &amp; AndroGoat Lab</text>
+    <text x="74" y="38" class="mono" font-size="10.5" font-weight="700" fill="#F472B6" letter-spacing="1.2">AI STEGANALYSIS &amp; MOBILE SEC</text>
+    <text x="74" y="58" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">FYNZA &amp; AndroGoat Lab</text>
 
-    <rect x="462" y="26" width="100" height="26" rx="13" fill="#FCE7F3" stroke="#F9A8D4" stroke-width="1"/>
-    <circle class="dot" cx="477" cy="39" r="3.5" fill="#DB2777"/>
-    <text x="488" y="43" class="mono" font-size="10.5" font-weight="700" fill="#9D174D">OPEN REPO ↗</text>
+    <rect x="462" y="26" width="100" height="26" rx="13" fill="#3D1230" stroke="#EC4899" stroke-opacity="0.6" stroke-width="1"/>
+    <circle class="dot" cx="477" cy="39" r="3.5" fill="#F472B6"/>
+    <text x="488" y="43" class="mono" font-size="10.5" font-weight="700" fill="#FCE7F3">OPEN REPO ↗</text>
 
-    <text x="24" y="96" class="sans" font-size="13.5" fill="#475569">AI steganalysis platform deploying custom PyTorch ResNet-18, alongside</text>
-    <text x="24" y="117" class="sans" font-size="13.5" fill="#475569">OWASP AndroGoat static/dynamic analysis using MobSF, JADX &amp; Apktool.</text>
+    <text x="24" y="96" class="sans" font-size="13.5" fill="#CBD5E1">AI steganalysis platform deploying custom PyTorch ResNet-18, alongside</text>
+    <text x="24" y="117" class="sans" font-size="13.5" fill="#CBD5E1">OWASP AndroGoat static/dynamic analysis using MobSF, JADX &amp; Apktool.</text>
 
-    <rect x="24" y="144" width="84" height="28" rx="8" fill="#FECDD3"/>
-    <text x="66" y="162" class="mono" font-size="11.5" font-weight="700" fill="#881337" text-anchor="middle">PyTorch</text>
+    <rect x="24" y="144" width="84" height="28" rx="8" fill="#3B1526" stroke="#F43F5E" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="66" y="162" class="mono" font-size="11.5" font-weight="700" fill="#FECDD3" text-anchor="middle">PyTorch</text>
 
-    <rect x="118" y="144" width="76" height="28" rx="8" fill="#FED7AA"/>
-    <text x="156" y="162" class="mono" font-size="11.5" font-weight="700" fill="#7C2D12" text-anchor="middle">MobSF</text>
+    <rect x="118" y="144" width="76" height="28" rx="8" fill="#33230F" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="156" y="162" class="mono" font-size="11.5" font-weight="700" fill="#FDE68A" text-anchor="middle">MobSF</text>
 
-    <rect x="204" y="144" width="124" height="28" rx="8" fill="#DDD6FE"/>
-    <text x="266" y="162" class="mono" font-size="11.5" font-weight="700" fill="#3B0764" text-anchor="middle">Steganalysis</text>
+    <rect x="204" y="144" width="124" height="28" rx="8" fill="#2E1A52" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="266" y="162" class="mono" font-size="11.5" font-weight="700" fill="#E9D5FF" text-anchor="middle">Steganalysis</text>
   </g>
-  <rect x="1.5" y="1.5" width="583" height="193" rx="16" stroke="#F9A8D4" stroke-width="1.5" fill="none"/>
+  <rect x="1.5" y="1.5" width="583" height="193" rx="16" stroke="#DB2777" stroke-opacity="0.7" stroke-width="1.4" fill="none"/>
 </svg>
