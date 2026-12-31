@@ -30,7 +30,6 @@
     <text x="26" y="95" class="mono" font-size="10" fill="#94A3B8">Mon</text>
     <text x="26" y="131" class="mono" font-size="10" fill="#94A3B8">Wed</text>
     <text x="26" y="167" class="mono" font-size="10" fill="#94A3B8">Fri</text>
-    <text x="64" y="58" class="mono" font-size="10" fill="#CBD5E1">Dec</text>
     <rect x="64" y="66" width="14" height="14" rx="3.5" fill="#26314A"/>
     <rect x="64" y="84" width="14" height="14" rx="3.5" fill="#26314A"/>
     <rect x="64" y="102" width="14" height="14" rx="3.5" fill="#26314A"/>
