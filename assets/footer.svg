@@ -1,33 +1,33 @@
-<svg width="1200" height="115" viewBox="0 0 1200 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="122" viewBox="0 0 1200 122" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fWave" x1="0" y1="0" x2="1200" y2="115" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1a1b27"/>
-      <stop offset="50%" stop-color="#24283b"/>
-      <stop offset="100%" stop-color="#1a1b27"/>
+    <linearGradient id="fMint" x1="0" y1="0" x2="1200" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="50%" stop-color="#A7F3D0"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
     </linearGradient>
-    <linearGradient id="fOverlay" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.22"/>
+    <linearGradient id="fSoft" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#ECFDF5" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.30"/>
     </linearGradient>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace; }
-      @keyframes drift { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-34px); } }
+      @keyframes drift { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-36px); } }
       @keyframes fadeA { 0%, 44% { opacity: 1; } 50%, 94% { opacity: 0; } 100% { opacity: 1; } }
       @keyframes fadeB { 0%, 44% { opacity: 0; } 50%, 94% { opacity: 1; } 100% { opacity: 0; } }
-      .w { animation: drift 9s ease-in-out infinite; }
+      .w { animation: drift 8.5s ease-in-out infinite; }
       .q1 { animation: fadeA 8s ease-in-out infinite; }
       .q2 { animation: fadeB 8s ease-in-out infinite; }
     </style>
   </defs>
 
-  <path d="M 0 38 C 220 4, 460 64, 720 32 C 940 6, 1080 54, 1200 28 L 1200 115 L 0 115 Z" fill="url(#fWave)"/>
-  <path class="w" d="M -50 48 C 200 18, 440 72, 700 40 C 960 10, 1100 58, 1270 34 L 1270 115 L -50 115 Z" fill="url(#fOverlay)"/>
+  <path d="M 0 40 C 220 4, 460 68, 720 34 C 940 6, 1080 56, 1200 28 L 1200 122 L 0 122 Z" fill="url(#fMint)"/>
+  <path class="w" d="M -50 52 C 200 20, 440 76, 700 42 C 960 10, 1100 60, 1270 36 L 1270 122 L -50 122 Z" fill="url(#fSoft)"/>
 
-  <text class="mono q1" x="600" y="84" font-size="13" font-weight="600" fill="#c0caf5" text-anchor="middle" letter-spacing="1.4">
+  <text class="mono q1" x="600" y="88" font-size="13.5" font-weight="700" fill="#053B2F" text-anchor="middle" letter-spacing="1.4">
     ⚡ PREVENTION IS IDEAL, BUT DETECTION IS A MUST.
   </text>
-  <text class="mono q2" x="600" y="84" font-size="13" font-weight="600" fill="#7dcfff" text-anchor="middle" letter-spacing="2">
+  <text class="mono q2" x="600" y="88" font-size="13.5" font-weight="700" fill="#053B2F" text-anchor="middle" letter-spacing="2">
     LEARNING · INVESTIGATING · DETECTING · RESPONDING
   </text>
 </svg>
